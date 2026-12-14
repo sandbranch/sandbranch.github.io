@@ -97,13 +97,15 @@ AREAS = [
         "slug": "freecad", "short": "FreeCAD", "accent": "#8a3b2e",
         "title": "Workbenches for FreeCAD",
         "desc": "Open-source FreeCAD workbenches in development: timber frame joinery, log house corners, "
-                "geodesic domes, folding cartons, SketchUp-style push-pull and snap-fit checks.",
+                "geodesic domes, tree houses, trailers and tiny houses on wheels, folding cartons, "
+                "SketchUp-style push-pull and snap-fit checks.",
         "intro": "Workbenches and tools for making real things: timber, cardboard and plastic. "
                  "All of them are in development; there are no releases yet.",
         "groups": [
             {"title": "Workbenches and libraries",
              "items": [{"repo": r, "state": "in development"} for r in
-                       ["FreeCAD-Mortise", "FreeCAD-Knut", "FreeCAD-Dome", "FreeCAD-Paperfold",
+                       ["FreeCAD-Mortise", "FreeCAD-Knut", "FreeCAD-Dome", "FreeCAD-Canopy",
+                        "FreeCAD-Trailer", "FreeCAD-Paperfold",
                         "FreeCAD-Freehand", "FreeCAD-Snapcheck", "FreeCAD-Formrelax"]]},
         ],
     },
