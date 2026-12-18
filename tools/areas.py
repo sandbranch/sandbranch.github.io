@@ -131,7 +131,8 @@ AREAS = [
         "slug": "nextcloud", "short": "Nextcloud", "accent": "#2d6f8a",
         "title": "Nextcloud",
         "desc": "Improvements for Nextcloud: a Roomy display mode for Nextcloud News, a grid density "
-                "setting for the Android app, and metric recipes for Nextcloud Cookbook.",
+                "setting for the Android app, metric recipes for Nextcloud Cookbook, and desktop sticky notes "
+                "that sync with Nextcloud Notes.",
         "intro": "Changes to Nextcloud apps we use every day.",
         "groups": [
             {"title": "Apps and changes",
@@ -147,6 +148,7 @@ AREAS = [
                   "link": GH + "nextcloud-android-grid/tree/grid-density-setting",
                   "state": "branch grid-density-setting"},
                  "cookbook-metric",
+                 "fastis",
              ]},
         ],
     },
@@ -154,14 +156,14 @@ AREAS = [
         "slug": "linux", "short": "Linux", "accent": "#5a5a5a",
         "title": "Linux on the desktop and on hardware",
         "desc": "Linux support for the ThinkPad X1 Tablet Gen 3 (fingerprint reader driver, S3 sleep, "
-                "wake on open, rear camera, microphone research) and a GNOME Shell extension.",
+                "wake on open, rear camera, microphone research), a sticky-notes app and a GNOME Shell extension.",
         "intro": "Making a tablet work under Linux, piece by piece, and small things for the GNOME desktop.",
         "groups": [
             {"title": "ThinkPad X1 Tablet Gen 3",
              "items": ["x1-tablet-gen3-fingerprint", "x1-tablet-gen3-wake-on-press", "x1-tablet-gen3-s3-sleep",
                        "x1-tablet-gen3-wake-on-open", "x1-tablet-gen3-back-camera",
                        "x1-tablet-gen3-microphone"]},
-            {"title": "GNOME", "items": ["platter-gnome-shell-extension"]},
+            {"title": "GNOME", "items": ["fastis", "platter-gnome-shell-extension"]},
         ],
     },
     {
